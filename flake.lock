@@ -4107,11 +4107,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1798839178,
-        "narHash": "sha256-aYt3cfAZkVJUIK9c8ovidw36uh0aLgz4g94BdF7uBIY=",
+        "lastModified": 1798889922,
+        "narHash": "sha256-sc0UNRqjBdbsNqVrPvqblqXponA/Fqt1tE2lxKvA0Ok=",
         "owner": "pleme-io",
         "repo": "substrate",
-        "rev": "2f636da0aa7fe94a2564db97f654e3e9af2059cd",
+        "rev": "c2cadb2bd717237fd182a620dad8c383eab30ba6",
         "type": "github"
       },
       "original": {
